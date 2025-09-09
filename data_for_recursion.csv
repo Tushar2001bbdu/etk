@@ -1,0 +1,8 @@
+EmpId,Name,Salary,ManagerId
+1,Rajesh,40000,NULL
+2,Amit,60000,1
+3,Sunita,70000,2
+4,Karan,44000,2
+5,Meena,48000,2
+6,Anil,70000,3
+7,Deepak,80000,3

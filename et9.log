@@ -1,0 +1,2 @@
+'2025-08-27 12:37:40,424' INFO Loaded employees.csv succesfully with 0 records.
+'2025-08-27 12:37:40,424' CRITICAL ETL pipeline aborted - No data loaded.

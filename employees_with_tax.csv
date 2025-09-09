@@ -1,0 +1,6 @@
+EmpID,Name,Department,Salary,bonus,final_salary
+101,Alice,HR,5000,1000.0,6000.0
+102,Bob,IT,7000,1400.0,8400.0
+103,Charlie,Finance,4500,900.0,5400.0
+104,David,IT,8000,1600.0,9600.0
+105,Eva,Marketing,5500,1100.0,6600.0
